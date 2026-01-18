@@ -1,0 +1,466 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+body{
+    width: 100%;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background: white;
+}
+.main{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+     justify-content: center;
+}
+.main .parent{
+    width: 65%;
+    height: 100vh;
+}
+.main .parent .child1{
+ width: 100%;
+ height: 10vh;
+ display: flex;
+}
+
+.parent .child1 .header{
+    width: 50%;
+    height: 100%;
+    display: flex;
+ align-items: center;
+
+}
+.parent .child1 .nav{
+     width: 50%;
+    height: 100%;
+
+}
+@media(max-width:768px){
+    .main .parent .child1{
+ width: 100%;
+ height: 8vh;
+ display: flex;
+}
+.main .parent{
+    width: 100%;
+   
+}
+
+}
+
+
+@media(min-width:769px) and (max-width:1024px){
+    .main .parent{
+    width: 98%;
+    height: 100vh;
+   
+}
+}
+
+
+
+
+.parent .child1 .header img{
+height: 60%;
+
+
+}
+.parent .child1 .header h3{
+    font-weight: 600;
+    font-size: large;
+
+}
+
+
+ .parent .child1 .nav{
+   display: flex;
+   justify-content: flex-end;
+   align-items: center;
+}
+ .parent .child1 .nav  ul{
+    display: flex;
+    gap: 1.6rem;
+    align-items: center;
+}
+ .parent .child1 .nav  ul li{
+    list-style: none;
+ }
+  .parent .child1 .nav  ul li a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.774);
+    cursor: pointer;
+  }
+   .parent .child1 .nav  ul .register{
+   
+    display: flex;
+    width: 8rem;
+    height: 2.2rem;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(92, 33, 255, 0.925);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+   }
+   .parent .child1 .nav  ul .register:hover{
+       background-color: rgba(51, 11, 161, 0.925);
+
+   }
+   .parent .child1 .nav  ul .register a{
+     color: white;
+     cursor: pointer;
+   }
+
+
+
+   @media(max-width:768px){
+
+.parent .child1 .header img{
+height: 100%;
+
+
+}
+.child1 .nav li:nth-child(1),
+.child1 .nav li:nth-child(2),
+.child1 .nav li:nth-child(3),
+.child1 .nav li:nth-child(4),
+.child1 .nav li:nth-child(5)
+{
+    display: none;
+}
+
+
+.parent .child1 .header h3{
+
+    font-size: large;
+
+}
+
+ 
+   .parent .child1 .nav  ul .register{
+    margin-right: 1rem;
+ 
+   }
+  
+   .parent .child1 .nav  ul .register a{
+
+   }
+ }
+.parent .child2{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+}
+.parent  .child2 .content1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.parent .child2 .content2{
+    width: 50%;
+    height: 100%;
+    display: flex;
+  position: relative;
+   align-items: center;
+}
+
+@media(max-width:768px){
+
+.parent .child2{
+    width: 100%;
+    height: 92vh;
+    display: flex;
+    flex-direction: column;
+}
+.parent  .child2 .content1{
+   
+    width: 100%;
+    height: 60%;
+    display: flex;
+    align-items: center;
+}
+.parent .child2 .content2{
+
+    width: 100%;
+    height: 40%;
+    display: flex;
+      order: -1;
+}
+
+
+
+
+}
+
+
+.parent  .child2 .content1 .text{
+   
+    height: 50vh;
+    align-items: center;
+    
+}
+.parent  .child2 .content1 .text h1{
+    color: rgb(0, 0, 99);
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.parent  .child2 .content1 .text .highlight1{
+    color: rgb(0, 0, 128);
+      font-weight: 650;
+}
+.parent  .child2 .content1 .text .highlight2{
+    color: rgba(71, 30, 255, 0.925);
+    font-weight: 650;
+}
+.parent  .child2 .content1 .text p{
+    font-size:large;
+    
+}
+.parent  .child2 .content1 .text .search-box{
+    display: flex;
+    height: 5vh;
+    width: 65%;
+    border: none;
+  
+}
+.parent  .child2 .content1 .text .search-box input{
+    padding:1vw 2vw;
+   border: none;
+     box-shadow:0px 0px 10px rgba(0, 0, 0, 0.774);
+
+}
+
+.parent  .child2 .content1 .text .search-box .search{
+    
+    display: flex;
+    font-size:small;
+    justify-content: center;
+    align-items: center;
+    padding:0.5rem;
+        background-color: rgba(92, 33, 255, 0.925);
+        color: white;
+        cursor: pointer;
+}
+.parent  .child2 .content1 .text .search-box .search:hover{
+
+ background-color: rgba(51, 11, 161, 0.925);
+
+}
+
+
+
+
+@media(max-width:768px){
+
+.parent  .child2 .content1 .text{
+   
+    height: 100%;
+    align-items: center;
+
+    
+}
+.parent  .child2 .content1 .text h1{
+   
+    font-size: xx-large;
+    padding: 10px;
+        text-align: center;
+}
+.parent  .child2 .content1 .text .highlight1{
+  
+}
+.parent  .child2 .content1 .text .highlight2{
+
+}
+.parent  .child2 .content1 .text p{
+    font-size:small;
+    text-align: center;
+    padding: 10px;
+    
+}
+.parent  .child2 .content1 .text .search-box{
+   display: flex;
+   width: 100%; 
+     justify-content: center;
+}
+.parent  .child2 .content1 .text .search-box input{
+    padding:1vw 2vw;
+   border: none;
+     box-shadow:0px 0px 10px rgba(0, 0, 0, 0.774);
+     justify-content: center;
+}
+
+.parent  .child2 .content1 .text .search-box .search{
+    
+    display: flex;
+    font-size:small;
+    justify-content: center;
+    align-items: center;
+    padding:0.5rem;
+        background-color: rgba(92, 33, 255, 0.925);
+        color: white;
+        cursor: pointer;
+}
+.parent  .child2 .content1 .text .search-box .search:hover{
+
+ background-color: rgba(51, 11, 161, 0.925);
+
+}
+    
+}
+
+
+.parent  .child2 .content2 .images{
+    width: 100%;
+    height: 50vh;
+   
+    position: relative;
+    display: flex;
+}
+
+
+.parent  .child2 .content2 .img1{
+    position: absolute;
+    width: 17rem;
+    border-radius: 10px;
+    bottom: 0;
+    left: 3%;
+    
+
+}
+.parent  .child2 .content2 .img2{
+    position: absolute;
+     border-radius: 10px;
+   width: 17rem;
+    right: 3%;
+
+
+}
+.parent  .child2 .content2 .inf{
+    position: absolute;
+    width: 50%;
+    height: 18%;
+   
+   right: 15%;
+   bottom: 20%;
+   border-radius: 10px;
+   background:linear-gradient(to right, #7057e2,#5534e7,#1c009b);
+   color: white;
+}
+
+@media(max-width:768px){
+    .parent  .child2 .content2 .images{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.parent  .child2 .content2 .img1{
+    position: relative;
+     border-radius: 10px;
+   width: 10rem;
+   height: 70%;
+    
+
+}
+.parent  .child2 .content2 .img2{
+    position: relative;
+     border-radius: 10px;
+   width: 10rem;
+   height: 70%;
+    
+
+
+}
+.parent  .child2 .content2 .inf{
+    position: absolute;
+    width: 70%;
+    height: 23%;
+
+   right: 5%;
+   bottom: 3%;
+   border-radius: 10px;
+   background:linear-gradient(to right, #7057e2,#5534e7,#1c009b);
+   color: white;
+   font-size: small;
+}
+
+
+}
+@media(min-width:769px) and (max-width:1024px){
+
+.parent  .child2 .content2 .images{
+    
+    height: 50vh;
+  
+}
+
+
+.parent  .child2 .content2 .img1{
+ 
+  width: 14em;
+   
+    
+
+}
+.parent  .child2 .content2 .img2{
+
+   width: 14em;
+   
+
+}
+.parent  .child2 .content2 .inf{
+    position: absolute;
+    width: 35vw;
+    height: 5em;
+
+}
+
+
+
+}
+@media(min-width:1100px) and (max-width:1280px){
+
+.parent  .child2 .content2 .images{
+    
+    height: 50vh;
+  
+}
+
+
+.parent  .child2 .content2 .img1{
+ 
+  width: 11em;
+   
+    
+
+}
+.parent  .child2 .content2 .img2{
+
+   width: 11em;
+   
+
+}
+.parent  .child2 .content2 .inf{
+    position: absolute;
+    width: 25vw;
+    height: 5em;
+
+}
+
+
+
+}
